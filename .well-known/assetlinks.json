@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.juansecorrea2310dev.catop",
+    "sha256_cert_fingerprints": ["5F:36:0C:53:EC:9D:95:76:2E:11:C5:C5:AE:80:06:50:7C:CD:03:67:3F:99:3C:CE:89:12:19:34:AB:68:37:54"]
+  }
+}]
